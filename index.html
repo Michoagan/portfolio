@@ -1,0 +1,1280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mario Benjamin MITCHOAGAN | Software Engineer • Full Stack Developer • Entrepreneur</title>
+    
+    <!-- Meta SEO -->
+    <meta name="description" content="Portfolio professionnel de Mario Benjamin Mitchoagan, développeur Full Stack & Mobile (Laravel, React, Flutter, Google Play Console). Découvrez mes réalisations.">
+    <meta name="keywords" content="Mario Mitchoagan, Mario Benjamin Mitchoagan, Software Engineer, Full Stack, Mobile, Laravel, React, ENEAM, EPITECH, Bénin">
+    <meta name="author" content="Mario Benjamin MITCHOAGAN">
+    
+    <!-- Google Fonts: Outfit & Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <!-- Arrière-plan animé (Canevas de Particules) -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Écran de Chargement -->
+    <div id="loader">
+        <div class="loader-content">
+            <span class="loader-title">MARIO.M</span>
+            <div class="loader-bar-bg">
+                <div class="loader-bar"></div>
+            </div>
+            <span class="loader-subtitle">Chargement du portfolio...</span>
+        </div>
+    </div>
+
+    <!-- Barre de Navigation Fixe -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-accent">&lt;</span>Mario<span class="logo-dot">.</span>M<span class="logo-accent">/&gt;</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#hero" class="nav-link active" data-section="hero">Accueil</a>
+                <a href="#about" class="nav-link" data-section="about">À Propos</a>
+                <a href="#experience" class="nav-link" data-section="experience">Expériences</a>
+                <a href="#skills" class="nav-link" data-section="skills">Compétences</a>
+                <a href="#education" class="nav-link" data-section="education">Formations</a>
+                <a href="#projects" class="nav-link" data-section="projects">Projets</a>
+                <a href="#services" class="nav-link" data-section="services">Services</a>
+                <a href="#contact" class="nav-link" data-section="contact">Contact</a>
+            </nav>
+
+            <button class="burger-menu" aria-label="Ouvrir le menu">
+                <span class="burger-bar"></span>
+                <span class="burger-bar"></span>
+                <span class="burger-bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section id="hero" class="section hero-section">
+            <div class="container hero-container">
+                <div class="hero-text-content">
+                    <div class="badge-hello">
+                        <span class="pulse-dot"></span>
+                        Disponible pour opportunités web &amp; mobile
+                    </div>
+                    <h1 class="hero-name">Mario Benjamin <span class="text-gradient">MITCHOAGAN</span></h1>
+                    <h2 class="hero-title">Software Engineer • Développeur Full Stack &amp; Mobile</h2>
+                    <p class="hero-description">
+                        Étudiant à l'ENEAM (UAC) et au programme d'élite *From Benin to the World* (EPITECH), je conçois des solutions numériques robustes, de la géolocalisation GPS en temps réel à la publication d'applications sur Google Play.
+                    </p>
+                    
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            <span>Voir mes projets</span>
+                            <i data-lucide="arrow-right" class="btn-icon"></i>
+                        </a>
+                        <a href="assets/cv.pdf" target="_blank" class="btn btn-secondary">
+                            <i data-lucide="download" class="btn-icon"></i>
+                            <span>Télécharger mon CV</span>
+                        </a>
+                    </div>
+                    
+                    <div class="hero-socials">
+                        <a href="https://www.linkedin.com/in/mario-michoagan-0bbb5b333" target="_blank" rel="noopener" class="social-link" title="LinkedIn">
+                            <i data-lucide="linkedin"></i>
+                        </a>
+                        <a href="https://github.com/Michoagan/" target="_blank" rel="noopener" class="social-link" title="GitHub">
+                            <i data-lucide="github"></i>
+                        </a>
+                        <a href="mailto:michoagansebegnon@gmail.com" class="social-link" title="Email">
+                            <i data-lucide="mail"></i>
+                        </a>
+                        <a href="https://wa.me/33779916444" target="_blank" rel="noopener" class="social-link" title="WhatsApp">
+                            <i data-lucide="message-circle"></i>
+                        </a>
+                        <a href="tel:+229015722257" class="social-link" title="Téléphone">
+                            <i data-lucide="phone"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-image-container">
+                    <!-- Blob SVG décoratif en arrière-plan -->
+                    <div class="hero-blob">
+                        <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                            <path fill="url(#hero-gradient)" d="M43.3,-60.7C55.4,-51.7,64.2,-37.9,71.2,-22.3C78.2,-6.6,83.4,10.8,78.2,25.6C73,40.4,57.5,52.5,41.9,62C26.3,71.5,10.7,78.5,-5.5,86C-21.7,93.6,-38.5,101.7,-51.2,95.1C-63.9,88.5,-72.5,67.3,-77.8,47.8C-83,28.3,-84.9,10.5,-81,-5.1C-77.1,-20.7,-67.4,-34.1,-56.3,-43.8C-45.2,-53.4,-32.7,-59.4,-19.7,-65.4C-6.7,-71.4,6.7,-77.4,20.7,-76.3C34.7,-75.1,49.3,-66.7,43.3,-60.7Z" transform="translate(100 100)" />
+                            <defs>
+                                <linearGradient id="hero-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#00f2fe" />
+                                    <stop offset="100%" stop-color="#7f00ff" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <!-- Photo portrait intégrale — directement dans le conteneur -->
+                    <div class="hero-avatar-content">
+                        <img src="assets/mario.jpg" alt="Mario Benjamin MITCHOAGAN" class="hero-avatar-img">
+                    </div>
+                    <div class="floating-badge badge-top-left">
+                        <i data-lucide="smartphone" class="color-cyan"></i>
+                        <span>Android Dev</span>
+                    </div>
+                    <div class="floating-badge badge-bottom-right">
+                        <i data-lucide="map-pin" class="color-violet"></i>
+                        <span>GPS Tracking</span>
+                    </div>
+                    <div class="floating-badge badge-bottom-left">
+                        <i data-lucide="code-2" class="color-cyan"></i>
+                        <span>Full Stack</span>
+                    </div>
+                </div>
+            </div>
+            
+            <a href="#about" class="scroll-indicator" aria-label="Défiler vers À Propos">
+                <i data-lucide="chevron-down"></i>
+            </a>
+        </section>
+
+        <!-- 2. À Propos Section -->
+        <section id="about" class="section about-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Qui suis-je ?</span>
+                    <h2 class="section-title">Mon Histoire &amp; Ma Vision</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text-card card-glass">
+                        <h3>Développeur Full Stack, Mobile &amp; Innovateur</h3>
+                        <p>
+                            Actuellement en <strong>Licence 3 d'Informatique de Gestion (ENEAM – UAC)</strong> et participant au prestigieux programme <strong>Benin to the World – Venture Creation Track</strong> (Future Studio / EPITECH Bénin), je me passionne pour la création d'architectures numériques performantes et scalables.
+                        </p>
+                        <p>
+                            Mon parcours combine rigueur académique et projets appliqués de grande envergure. J'ai acquis une solide expérience pratique dans le développement de plateformes web (Laravel/React), d'applications mobiles (Flutter) et de solutions connectées. Mon expertise s'étend de la mise en place de systèmes de géolocalisation GPS en temps réel à l'intégration d'APIs complexes (Plaid) et d'outils d'Intelligence Artificielle modernes.
+                        </p>
+                        <div class="play-console-badge">
+                            <div class="badge-icon-box">
+                                <i data-lucide="play"></i>
+                            </div>
+                            <div class="badge-text-box">
+                                <h4>AidjiSoft (Google Play Developer)</h4>
+                                <p>Éditeur Android actif. Publication de l'application <strong>NDTG Teacher</strong> et gestion de validation des fiches de production .aab.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-stats-container">
+                        <div class="stat-card card-glass">
+                            <span class="stat-number" data-target="4">0</span>
+                            <span class="stat-label">Années de Pratique</span>
+                        </div>
+                        <div class="stat-card card-glass">
+                            <span class="stat-number" data-target="5">0</span>
+                            <span class="stat-label">Projets Majeurs Déployés</span>
+                        </div>
+                        <div class="stat-card card-glass">
+                            <span class="stat-number" data-target="15">0</span>
+                            <span class="stat-label">Technologies Maîtrisées</span>
+                        </div>
+                        <div class="stat-card card-glass">
+                            <span class="stat-number" data-target="100">0</span><span class="stat-label-pct">%</span>
+                            <span class="stat-label">Rigueur &amp; Sécurité</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Expériences Section -->
+        <section id="experience" class="section experience-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Mon parcours professionnel</span>
+                    <h2 class="section-title">Timeline des Expériences</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="timeline">
+                    <!-- Expérience 1: Play Console -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2026 - Présent</div>
+                        <div class="timeline-content card-glass">
+                            <div class="experience-header">
+                                <div class="experience-role-box">
+                                    <h3 class="experience-title">Publication &amp; Gestion d'applications Android</h3>
+                                    <h4 class="experience-company">AidjiSoft (Compte développeur Google Play)</h4>
+                                </div>
+                                <span class="experience-loc"><i data-lucide="map-pin"></i> Google Play Store</span>
+                            </div>
+                            <p class="experience-desc">
+                                Administration et gestion du cycle de vie des applications mobiles sur la console développeur de Google.
+                            </p>
+                            <div class="experience-key-points">
+                                <strong>Réalisations majeures :</strong>
+                                <ul>
+                                    <li>Déploiement de l'application publiée <strong>NDTG Teacher</strong>.</li>
+                                    <li>Configuration complète des fiches Play Store et suivi du processus de validation des bundles `.aab`.</li>
+                                    <li>Mise en place de tests internes et de versions alpha pour l'assurance qualité.</li>
+                                </ul>
+                            </div>
+                            <div class="tech-tags">
+                                <span class="tag">Google Play Console</span>
+                                <span class="tag">Android Bundle (.aab)</span>
+                                <span class="tag">Flutter</span>
+                                <span class="tag">QA Testing</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Expérience 2: Projets Personnels & Freelance -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2025 - Présent</div>
+                        <div class="timeline-content card-glass">
+                            <div class="experience-header">
+                                <div class="experience-role-box">
+                                    <h3 class="experience-title">Développeur Full Stack</h3>
+                                    <h4 class="experience-company">Freelance / Projets personnels</h4>
+                                </div>
+                                <span class="experience-loc"><i data-lucide="map-pin"></i> Bénin / À distance</span>
+                            </div>
+                            <p class="experience-desc">
+                                Conception complète d'architectures web et mobiles robustes pour répondre à des problématiques variées.
+                            </p>
+                            <div class="experience-key-points">
+                                <strong>Réalisations majeures :</strong>
+                                <ul>
+                                    <li>Conception de plateformes avec React (Frontend) et Laravel (Backend API REST).</li>
+                                    <li>Intégration de modules de cartographie avec Leaflet.js pour le repérage GPS en temps réel.</li>
+                                    <li>Gestion stricte des autorisations multi-rôles (administrateurs, médecins/hôpitaux, vendeurs, livreurs, écoles).</li>
+                                </ul>
+                            </div>
+                            <div class="tech-tags">
+                                <span class="tag">Laravel</span>
+                                <span class="tag">React</span>
+                                <span class="tag">Leaflet.js</span>
+                                <span class="tag">GPS Tracking</span>
+                                <span class="tag">Git / GitHub</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Expérience 3: Stagiaire INOVA.makers -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Mai 2025 - Juillet 2025</div>
+                        <div class="timeline-content card-glass">
+                            <div class="experience-header">
+                                <div class="experience-role-box">
+                                    <h3 class="experience-title">Stagiaire Développeur Web</h3>
+                                    <h4 class="experience-company">INOVA.makers</h4>
+                                </div>
+                                <span class="experience-loc"><i data-lucide="map-pin"></i> Cotonou, Bénin</span>
+                            </div>
+                            <p class="experience-desc">
+                                Participation active au développement de solutions d'e-commerce et de livraison pour les entreprises locales.
+                            </p>
+                            <div class="experience-key-points">
+                                <strong>Réalisations majeures :</strong>
+                                <ul>
+                                    <li>Développement d'une application web de gestion de restaurants (Laravel/PHP).</li>
+                                    <li>Mise en place d'un suivi de livreurs par GPS en temps réel et localisation des restaurants.</li>
+                                    <li>Gestion complète des comptes utilisateurs, paniers et catalogues de mets.</li>
+                                </ul>
+                            </div>
+                            <div class="tech-tags">
+                                <span class="tag">Laravel</span>
+                                <span class="tag">PHP</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Leaflet.js</span>
+                                <span class="tag">MySQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Expérience 4: Développeur Académique -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2023 - 2024</div>
+                        <div class="timeline-content card-glass">
+                            <div class="experience-header">
+                                <div class="experience-role-box">
+                                    <h3 class="experience-title">Concepteur &amp; Développeur Full Stack</h3>
+                                    <h4 class="experience-company">Projets Académiques &amp; Freelance</h4>
+                                </div>
+                                <span class="experience-loc"><i data-lucide="map-pin"></i> ENEAM UAC</span>
+                            </div>
+                            <p class="experience-desc">
+                                Modélisation et programmation de plateformes scolaires et d'évaluation complexes au sein du cursus académique.
+                            </p>
+                            <div class="experience-key-points">
+                                <strong>Réalisations majeures :</strong>
+                                <ul>
+                                    <li><strong>Notre-Dame PRO :</strong> Digitalisation scolaire complète (gestion des élèves, parents, inscriptions et workflow de notes).</li>
+                                    <li><strong>Gestionnaire d'Examens :</strong> Saisie de notes, attribution de numéros de tables et import/export Excel automatisé.</li>
+                                </ul>
+                            </div>
+                            <div class="tech-tags">
+                                <span class="tag">Laravel</span>
+                                <span class="tag">React</span>
+                                <span class="tag">MySQL</span>
+                                <span class="tag">Excel Import</span>
+                                <span class="tag">PHP</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Compétences Section -->
+        <section id="skills" class="section skills-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Ce que je maîtrise</span>
+                    <h2 class="section-title">Compétences Techniques</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Catégorie 1: Web & Frontend -->
+                    <div class="skill-category card-glass">
+                        <div class="category-header">
+                            <i data-lucide="layout" class="color-cyan"></i>
+                            <h3>Développement Web &amp; Frontend</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>React.js / Next.js</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar" style="width: 0%;" data-val="90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Vue.js</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar" style="width: 0%;" data-val="80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>TypeScript / JavaScript</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar" style="width: 0%;" data-val="85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML5 / CSS3</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar" style="width: 0%;" data-val="95%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Catégorie 2: Backend & Logiciel -->
+                    <div class="skill-category card-glass">
+                        <div class="category-header">
+                            <i data-lucide="server" class="color-violet"></i>
+                            <h3>Backend &amp; Architecture</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Laravel (PHP)</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar" style="width: 0%;" data-val="95%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Node.js / NestJS</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar" style="width: 0%;" data-val="80%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Conception OOP (Java, C#)</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar" style="width: 0%;" data-val="75%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>IA (ChatGPT, Gemini, DeepSeek APIs)</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar" style="width: 0%;" data-val="85%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Catégorie 3: BDD & Mobile -->
+                    <div class="skill-category card-glass">
+                        <div class="category-header">
+                            <i data-lucide="database" class="color-cyan"></i>
+                            <h3>Bases de données &amp; Mobile</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>MySQL / PostgreSQL</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar" style="width: 0%;" data-val="90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Flutter / Dart (Android &amp; iOS)</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar" style="width: 0%;" data-val="85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>React Native</span>
+                                    <span>75%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar" style="width: 0%;" data-val="75%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Google Play Console / Firebase</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar" style="width: 0%;" data-val="85%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Catégorie 4: Outils & Méthodes -->
+                    <div class="skill-category card-glass">
+                        <div class="category-header">
+                            <i data-lucide="cpu" class="color-violet"></i>
+                            <h3>Outils, Cartographie &amp; DevOps</h3>
+                        </div>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Git / GitHub</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar" style="width: 0%;" data-val="95%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Leaflet.js (Géolocalisation GPS)</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar" style="width: 0%;" data-val="90%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Docker / VS Code / Postman / Figma</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar" style="width: 0%;" data-val="85%"></div></div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Méthodes Agile / Scrum</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="progress-bar-bg"><div class="progress-bar" style="width: 0%;" data-val="85%"></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Formations Section -->
+        <section id="education" class="section education-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Mon parcours académique</span>
+                    <h2 class="section-title">Diplômes &amp; Écoles</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="education-grid">
+                    <!-- Formation 1: EPITECH -->
+                    <div class="education-card card-glass">
+                        <div class="education-icon-box">
+                            <i data-lucide="award"></i>
+                        </div>
+                        <div class="education-body">
+                            <span class="education-year">Depuis avril 2026</span>
+                            <h3>Benin to the World – Venture Creation Track</h3>
+                            <h4>Future Studio / EPITECH Bénin</h4>
+                            <p>
+                                Programme d'élite en entrepreneuriat technologique et innovation logicielle pour concevoir des solutions scalables et performantes à fort impact.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Formation 2: ENEAM Licence 3 -->
+                    <div class="education-card card-glass">
+                        <div class="education-icon-box">
+                            <i data-lucide="graduation-cap"></i>
+                        </div>
+                        <div class="education-body">
+                            <span class="education-year">Depuis 2025</span>
+                            <h3>Licence 3 – Informatique de Gestion (IG)</h3>
+                            <h4>ENEAM / UAC – Cotonou</h4>
+                            <p>
+                                Spécialisation en Analyse Informatique &amp; Programmation. Apprentissage approfondi des architectures logicielles complexes et de la gestion de base de données avancée.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Formation 3: ENEAM Licence 1 & 2 -->
+                    <div class="education-card card-glass">
+                        <div class="education-icon-box">
+                            <i data-lucide="graduation-cap"></i>
+                        </div>
+                        <div class="education-body">
+                            <span class="education-year">2022 - 2024</span>
+                            <h3>Licence 1 &amp; 2 – Informatique de Gestion (IG)</h3>
+                            <h4>ENEAM / UAC – Cotonou</h4>
+                            <p>
+                                Apprentissage des fondamentaux de l'informatique de gestion, conception algorithmique, et bases de données relationnelles MySQL/PostgreSQL.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Formation 4: BAC -->
+                    <div class="education-card card-glass">
+                        <div class="education-icon-box">
+                            <i data-lucide="book-open"></i>
+                        </div>
+                        <div class="education-body">
+                            <span class="education-year">2021 - 2022</span>
+                            <h3>Baccalauréat Général (Série D)</h3>
+                            <h4>CSP "Notre Dame de Toutes Grâces" – Cotonou</h4>
+                            <p>
+                                Spécialisation Biologie-Géologie et Mathématiques — Obtenu avec la Mention Assez Bien.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Mes Projets Section -->
+        <section id="projects" class="section projects-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Mes réalisations</span>
+                    <h2 class="section-title">Projets Phares</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Projet 1: FinLevels -->
+                    <div class="project-card card-glass" data-project="finlevels">
+                        <div class="project-img-box">
+                            <div class="project-img-placeholder gradient-finlevels">
+                                <i data-lucide="trending-up"></i>
+                                <span>FinLevels SaaS</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-badge">FinTech SaaS</span>
+                            <h3>FinLevels</h3>
+                            <p class="project-short-desc">
+                                Partage sécurisé de données financières entre entreprises, investisseurs et banques.
+                            </p>
+                            <div class="project-tech-badges">
+                                <span>Laravel</span>
+                                <span>React</span>
+                                <span>Plaid API</span>
+                            </div>
+                            <button class="btn btn-card-details">
+                                En savoir plus <i data-lucide="chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Projet 2: E-Doto -->
+                    <div class="project-card card-glass" data-project="edoto">
+                        <div class="project-img-box">
+                            <div class="project-img-placeholder gradient-edoto">
+                                <i data-lucide="activity"></i>
+                                <span>E-Doto Health</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-badge">E-Santé</span>
+                            <h3>E-Doto</h3>
+                            <p class="project-short-desc">
+                                Plateforme inter-hospitalière pour centraliser les dossiers médicaux partagés au Bénin.
+                            </p>
+                            <div class="project-tech-badges">
+                                <span>Laravel</span>
+                                <span>React</span>
+                                <span>MySQL</span>
+                            </div>
+                            <button class="btn btn-card-details">
+                                En savoir plus <i data-lucide="chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Projet 3: Notre-Dame PRO -->
+                    <div class="project-card card-glass" data-project="notredame">
+                        <div class="project-img-box">
+                            <div class="project-img-placeholder gradient-notredame">
+                                <i data-lucide="school"></i>
+                                <span>Notre-Dame PRO</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-badge">EdTech</span>
+                            <h3>Notre-Dame PRO</h3>
+                            <p class="project-short-desc">
+                                Gestion scolaire globale digitalisant l'administration et le suivi pédagogique.
+                            </p>
+                            <div class="project-tech-badges">
+                                <span>Laravel</span>
+                                <span>React</span>
+                                <span>Flutter</span>
+                            </div>
+                            <button class="btn btn-card-details">
+                                En savoir plus <i data-lucide="chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Projet 4: Gestion des Examens -->
+                    <div class="project-card card-glass" data-project="examens">
+                        <div class="project-img-box">
+                            <div class="project-img-placeholder gradient-examens">
+                                <i data-lucide="file-text"></i>
+                                <span>Examens Manager</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-badge">Éducation</span>
+                            <h3>Gestion des Examens</h3>
+                            <p class="project-short-desc">
+                                Automatisation complète du processus d'examens, des convocations aux relevés.
+                            </p>
+                            <div class="project-tech-badges">
+                                <span>Laravel</span>
+                                <span>React</span>
+                                <span>Excel Import</span>
+                            </div>
+                            <button class="btn btn-card-details">
+                                En savoir plus <i data-lucide="chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Projet 5: Projet Zâ (Restauration) -->
+                    <div class="project-card card-glass" data-project="za">
+                        <div class="project-img-box">
+                            <div class="project-img-placeholder gradient-za">
+                                <i data-lucide="map"></i>
+                                <span>Projet Zâ</span>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="project-badge">E-Commerce / Cartographie</span>
+                            <h3>Projet Zâ</h3>
+                            <p class="project-short-desc">
+                                Restauration en ligne avec géolocalisation dynamique des livreurs et clients.
+                            </p>
+                            <div class="project-tech-badges">
+                                <span>Laravel</span>
+                                <span>Leaflet.js</span>
+                                <span>MySQL</span>
+                            </div>
+                            <button class="btn btn-card-details">
+                                En savoir plus <i data-lucide="chevron-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. Services Section -->
+        <section id="services" class="section services-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Ce que j'offre</span>
+                    <h2 class="section-title">Mes Services Professionnels</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="services-grid">
+                    <!-- Service 1 -->
+                    <div class="service-card card-glass">
+                        <div class="service-icon"><i data-lucide="globe"></i></div>
+                        <h3>Développement Web Full Stack</h3>
+                        <p>Applications web robustes, rapides et responsives basées sur React, Laravel, et Vue.js, adaptées à tout support.</p>
+                    </div>
+                    <!-- Service 2 -->
+                    <div class="service-card card-glass">
+                        <div class="service-icon"><i data-lucide="database"></i></div>
+                        <h3>Architecture Logicielle &amp; BDD</h3>
+                        <p>Conception de structures de bases de données relationnelles optimisées (MySQL, PostgreSQL) et d'architectures SaaS.</p>
+                    </div>
+                    <!-- Service 3 -->
+                    <div class="service-card card-glass">
+                        <div class="service-icon"><i data-lucide="smartphone"></i></div>
+                        <h3>Développement Mobile &amp; Publication</h3>
+                        <p>Création d'applications Android/iOS avec Flutter. Déploiement guidé et gestion via mon compte Google Play Console (AidjiSoft).</p>
+                    </div>
+                    <!-- Service 4 -->
+                    <div class="service-card card-glass">
+                        <div class="service-icon"><i data-lucide="link"></i></div>
+                        <h3>Intégrations API complexes</h3>
+                        <p>Connexions fluides à des APIs financières cryptées (Plaid) et des systèmes de cartographie/géolocalisation (Leaflet.js).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Technologies préférées (Tape défilante) -->
+        <section class="tech-carousel-section scroll-reveal">
+            <div class="tech-carousel-title">Technologies Préférées</div>
+            <div class="tech-ticker-container">
+                <div class="tech-ticker">
+                    <div class="tech-ticker-item">Laravel</div>
+                    <div class="tech-ticker-item">React</div>
+                    <div class="tech-ticker-item">PHP</div>
+                    <div class="tech-ticker-item">Node.js</div>
+                    <div class="tech-ticker-item">MySQL</div>
+                    <div class="tech-ticker-item">PostgreSQL</div>
+                    <div class="tech-ticker-item">Flutter</div>
+                    <div class="tech-ticker-item">Docker</div>
+                    <div class="tech-ticker-item">Git</div>
+                    <div class="tech-ticker-item">Figma</div>
+                    <div class="tech-ticker-item">Plaid API</div>
+                    <div class="tech-ticker-item">Leaflet.js</div>
+                </div>
+                <!-- Cloned for loop stability -->
+                <div class="tech-ticker" aria-hidden="true">
+                    <div class="tech-ticker-item">Laravel</div>
+                    <div class="tech-ticker-item">React</div>
+                    <div class="tech-ticker-item">PHP</div>
+                    <div class="tech-ticker-item">Node.js</div>
+                    <div class="tech-ticker-item">MySQL</div>
+                    <div class="tech-ticker-item">PostgreSQL</div>
+                    <div class="tech-ticker-item">Flutter</div>
+                    <div class="tech-ticker-item">Docker</div>
+                    <div class="tech-ticker-item">Git</div>
+                    <div class="tech-ticker-item">Figma</div>
+                    <div class="tech-ticker-item">Plaid API</div>
+                    <div class="tech-ticker-item">Leaflet.js</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 9. Témoignages Section -->
+        <section id="testimonials" class="section testimonials-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Ce qu'ils disent</span>
+                    <h2 class="section-title">Témoignages</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="testimonials-slider">
+                    <div class="testimonial-card card-glass active">
+                        <div class="testimonial-rating">
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                        </div>
+                        <p class="testimonial-comment">
+                            "Mario a fait preuve d'un sens aigu de l'architecture logicielle lors de la conception de FinLevels. Sa capacité à intégrer de manière fluide et sécurisée l'API bancaire Plaid a été un atout majeur pour notre réussite."
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">MM</div>
+                            <div>
+                                <h4 class="author-name">Co-fondateur FinLevels</h4>
+                                <span class="author-company">FinLevels SaaS</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card card-glass">
+                        <div class="testimonial-rating">
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                            <i data-lucide="star" class="star-filled"></i>
+                        </div>
+                        <p class="testimonial-comment">
+                            "L'implémentation de la géolocalisation en temps réel sur la plateforme de restauration Projet Zâ a été menée avec succès. Mario est un développeur rigoureux et doté d'une excellente logique algorithmique."
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">IM</div>
+                            <div>
+                                <h4 class="author-name">Directeur Technique</h4>
+                                <span class="author-company">INOVA Makers</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-nav">
+                    <button class="t-nav-btn active" data-slide="0" aria-label="Auteur 1"></button>
+                    <button class="t-nav-btn" data-slide="1" aria-label="Auteur 2"></button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. FAQ Section -->
+        <section id="faq" class="section faq-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Des questions ?</span>
+                    <h2 class="section-title">Questions Fréquentes (FAQ)</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="faq-list">
+                    <div class="faq-item card-glass">
+                        <button class="faq-question">
+                            <span>Travaillez-vous à distance ?</span>
+                            <i data-lucide="plus" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Oui, je travaille principalement à distance ou en mode hybride. Je dispose d'une infrastructure complète me permettant de collaborer efficacement avec des équipes internationales situées en Afrique et en Europe.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="faq-item card-glass">
+                        <button class="faq-question">
+                            <span>Quels sont vos délais moyens de réalisation ?</span>
+                            <i data-lucide="plus" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Les délais dépendent entièrement de l'envergure du projet. Une plateforme SaaS MVP peut prendre entre 4 et 8 semaines, tandis que des applications plus ciblées ou des intégrations d'APIs tierces peuvent être complétées sous 2 à 3 semaines. J'établis toujours un planning précis dans le cahier des charges initial.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item card-glass">
+                        <button class="faq-question">
+                            <span>Quelles technologies préférez-vous pour le backend et le frontend ?</span>
+                            <i data-lucide="plus" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Pour le backend, mon choix privilégié est <strong>Laravel (PHP)</strong> pour sa robustesse, sa sécurité native et sa vitesse de développement. Pour les applications hautement concurrentielles, j'utilise également NestJS (TypeScript). Côté frontend, <strong>React.js</strong> et Next.js sont mes outils par excellence pour concevoir des applications web interactives.</p>
+                        </div>
+                    </div>
+
+                    <div class="faq-item card-glass">
+                        <button class="faq-question">
+                            <span>Proposez-vous également de déployer des applications mobiles ?</span>
+                            <i data-lucide="plus" class="faq-icon"></i>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Tout à fait. Grâce à mon compte développeur <strong>Google Play Console (AidjiSoft)</strong>, je m'occupe de la configuration de production, de la compilation, et de la publication de vos applications Android sur le Play Store, en veillant au respect des consignes de sécurité de Google.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 11. Contact Section -->
+        <section id="contact" class="section contact-section scroll-reveal">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-subtitle">Parlons de votre projet</span>
+                    <h2 class="section-title">Me Contacter</h2>
+                    <div class="header-line"></div>
+                </div>
+                
+                <div class="contact-grid">
+                    <div class="contact-info-card card-glass">
+                        <h3>Coordonnées</h3>
+                        <p>N'hésitez pas à me contacter pour toute demande de collaboration, de consultation d'architecture logicielle ou de développement de projet.</p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i data-lucide="mail"></i></div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <a href="mailto:michoagansebegnon@gmail.com">michoagansebegnon@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i data-lucide="phone"></i></div>
+                                <div>
+                                    <h4>Téléphone</h4>
+                                    <a href="tel:+229015722257">+229 01 57 22 257</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i data-lucide="message-square"></i></div>
+                                <div>
+                                    <h4>WhatsApp</h4>
+                                    <a href="https://wa.me/33779916444" target="_blank" rel="noopener">+33 7 79 91 64 44</a>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-detail-item">
+                                <div class="detail-icon"><i data-lucide="map-pin"></i></div>
+                                <div>
+                                    <h4>Localisation</h4>
+                                    <span>Cotonou, Bénin</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-socials-box">
+                            <h4>Suivez-moi</h4>
+                            <div class="social-icons">
+                                <a href="https://www.linkedin.com/in/mario-michoagan-0bbb5b333" target="_blank" rel="noopener" class="social-link" title="LinkedIn"><i data-lucide="linkedin"></i></a>
+                                <a href="https://github.com/Michoagan/" target="_blank" rel="noopener" class="social-link" title="GitHub"><i data-lucide="github"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-card card-glass">
+                        <h3>Envoyer un Message</h3>
+                        <form id="contact-form">
+                            <div class="form-group">
+                                <label for="form-name">Nom complet</label>
+                                <input type="text" id="form-name" required placeholder="Ex. Jean Dupont">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">Adresse email</label>
+                                <input type="email" id="form-email" required placeholder="Ex. jean.dupont@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-subject">Sujet</label>
+                                <input type="text" id="form-subject" required placeholder="Ex. Opportunité de projet SaaS">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Message</label>
+                                <textarea id="form-message" rows="5" required placeholder="Décrivez brièvement vos besoins..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <span>Envoyer le message</span>
+                                <i data-lucide="send" class="btn-icon"></i>
+                            </button>
+                            <div id="form-status" class="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project Modals (Modale pour le détail de chaque projet) -->
+    <div id="project-modal" class="modal">
+        <div class="modal-overlay"></div>
+        <div class="modal-wrapper">
+            <button class="modal-close" aria-label="Fermer la modale"><i data-lucide="x"></i></button>
+            <div class="modal-body">
+                <!-- Rempli dynamiquement en JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- 12. Footer -->
+    <footer>
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#hero" class="logo">
+                    <span class="logo-accent">&lt;</span>Mario<span class="logo-dot">.</span>M<span class="logo-accent">/&gt;</span>
+                </a>
+                <p>Création de solutions fiables et performantes.</p>
+            </div>
+            
+            <div class="footer-msg">
+                Merci de votre visite !
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Mario Benjamin MITCHOAGAN. Tous droits réservés.</p>
+                <button class="back-to-top" id="back-to-top" aria-label="Retour en haut">
+                    <i data-lucide="arrow-up"></i>
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Templates de contenu pour les Modales de Projets (chargés par JS) -->
+    <script type="text/template" id="tmpl-finlevels">
+        <div class="modal-header">
+            <span class="modal-project-badge">FinTech SaaS</span>
+            <h2>FinLevels</h2>
+            <h3>Co-fondateur &amp; Full Stack Software Engineer</h3>
+        </div>
+        <div class="modal-grid">
+            <div class="modal-img-box gradient-finlevels">
+                <i data-lucide="trending-up"></i>
+                <span>FinLevels ERP</span>
+            </div>
+            <div class="modal-info-box">
+                <h4>Contexte</h4>
+                <p>FinLevels est une plateforme SaaS développée pour simplifier le partage sécurisé de données financières entre entreprises, investisseurs et institutions financières. Le projet répond au besoin d'automatiser la collecte et la vérification des informations financières afin de faciliter les prises de décision.</p>
+                
+                <h4>Ma mission</h4>
+                <p>En tant que co-fondateur et développeur principal, je participe à toutes les étapes du projet :</p>
+                <ul>
+                    <li>Analyse des besoins et modélisation initiale des données.</li>
+                    <li>Conception de l'architecture logicielle multi-tenant et robuste.</li>
+                    <li>Développement complet du frontend en React et du backend en Laravel.</li>
+                    <li>Intégration et gestion sécurisée de l'API bancaire Plaid.</li>
+                    <li>Sécurisation des données financières hautement confidentielles.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="modal-details-full">
+            <h4>Principales fonctionnalités</h4>
+            <div class="feature-tags-grid">
+                <span>Authentification sécurisée (OAuth / Sanctum)</span>
+                <span>Gestion des organisations et permissions multi-niveaux</span>
+                <span>Connexion aux comptes bancaires via Plaid</span>
+                <span>Synchronisation et analyse des flux de trésorerie</span>
+                <span>Tableau de bord financier interactif</span>
+                <span>Génération automatisée de rapports comptables</span>
+            </div>
+            
+            <h4>Défis techniques relevés</h4>
+            <p><strong>Intégration de l'API Plaid :</strong> Gestion robuste de la synchronisation asynchrone des flux financiers et gestion de l'expiration et du rafraîchissement sécurisé des tokens bancaires cryptés.</p>
+            <p><strong>Architecture multi-tenant :</strong> Conception d'un cloisonnement étanche des données de chaque organisation pour garantir l'intégrité et la confidentialité totale du SaaS.</p>
+            
+            <div class="modal-tech-box">
+                <strong>Technologies utilisées :</strong>
+                <div class="tech-tags">
+                    <span class="tag">Laravel</span>
+                    <span class="tag">React</span>
+                    <span class="tag">PHP</span>
+                    <span class="tag">MySQL</span>
+                    <span class="tag">Plaid API</span>
+                    <span class="tag">Git / GitHub</span>
+                </div>
+            </div>
+        </div>
+    </script>
+
+    <script type="text/template" id="tmpl-edoto">
+        <div class="modal-header">
+            <span class="modal-project-badge">E-Santé</span>
+            <h2>E-Doto</h2>
+            <h3>Fondateur &amp; Full Stack Software Engineer</h3>
+        </div>
+        <div class="modal-grid">
+            <div class="modal-img-box gradient-edoto">
+                <i data-lucide="activity"></i>
+                <span>E-Doto Health</span>
+            </div>
+            <div class="modal-info-box">
+                <h4>Contexte</h4>
+                <p>E-Doto est une plateforme de gestion inter-hospitalière conçue pour centraliser les dossiers médicaux des patients et faciliter leur suivi et transfert entre plusieurs établissements de santé au Bénin.</p>
+                
+                <h4>Ma mission</h4>
+                <ul>
+                    <li>Conception complète de l'architecture logicielle et de la base de données.</li>
+                    <li>Développement Full Stack (API Laravel, Client React.js).</li>
+                    <li>Modélisation des permissions pour respecter le secret médical.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="modal-details-full">
+            <h4>Principales fonctionnalités</h4>
+            <div class="feature-tags-grid">
+                <span>Gestion centralisée des hôpitaux et cliniques partenaires</span>
+                <span>Dossiers médicaux uniques et historiques de soins partagés</span>
+                <span>Authentification forte et traçabilité absolue des actions des praticiens</span>
+                <span>Module de recherche sécurisé par identifiant de santé national</span>
+            </div>
+            
+            <h4>Défis techniques relevés</h4>
+            <p><strong>Confidentialité &amp; Sécurité :</strong> Chiffrement des informations sensibles en base de données et traçabilité rigoureuse (logs d'accès horodatés et immuables pour chaque consultation de dossier médical).</p>
+            <p><strong>Architecture modulaire :</strong> Création d'une structure logicielle extensible facilitant le raccordement futur de nouveaux établissements de santé.</p>
+            
+            <div class="modal-tech-box">
+                <strong>Technologies utilisées :</strong>
+                <div class="tech-tags">
+                    <span class="tag">Laravel</span>
+                    <span class="tag">React</span>
+                    <span class="tag">PHP</span>
+                    <span class="tag">MySQL</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+            </div>
+        </div>
+    </script>
+
+    <script type="text/template" id="tmpl-notredame">
+        <div class="modal-header">
+            <span class="modal-project-badge">EdTech</span>
+            <h2>Notre-Dame PRO</h2>
+            <h3>Full Stack Software Engineer</h3>
+        </div>
+        <div class="modal-grid">
+            <div class="modal-img-box gradient-notredame">
+                <i data-lucide="school"></i>
+                <span>Notre-Dame PRO</span>
+            </div>
+            <div class="modal-info-box">
+                <h4>Contexte</h4>
+                <p>Notre-Dame PRO est une solution complète de gestion scolaire destinée aux établissements secondaires afin de digitaliser l'ensemble de leurs processus administratifs, pédagogiques et financiers.</p>
+                
+                <h4>Ma mission</h4>
+                <ul>
+                    <li>Conception et développement de l'ensemble de la plateforme.</li>
+                    <li>Création de l'API REST Laravel sécurisée par tokens (Sanctum).</li>
+                    <li>Modélisation de la base de données et implémentation de la validation de notes.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="modal-details-full">
+            <h4>Principales fonctionnalités</h4>
+            <div class="feature-tags-grid">
+                <span>Inscriptions et réinscriptions en ligne avec calcul de scolarité</span>
+                <span>Cahier de texte numérique mobile pour les enseignants</span>
+                <span>Espace Parent mobile pour le suivi des notes, absences et paiements</span>
+                <span>Portail administratif : emplois du temps et relevés de notes</span>
+                <span>Workflow de validation des notes restrictif (censeur/direction)</span>
+            </div>
+            
+            <h4>Défis techniques relevés</h4>
+            <p><strong>Workflow strict d'intégrité académique :</strong> Développement d'une règle métier selon laquelle les professeurs peuvent saisir les notes mais seul le Censeur ou la Direction peut modifier une note déjà validée, assurant la traçabilité complète des bulletins scolaires.</p>
+            <p><strong>Multi-plateforme :</strong> Synchronisation temps réel des données entre l'API Laravel, le tableau de bord React.js et les applications mobiles Flutter (destinées aux parents et enseignants).</p>
+            
+            <div class="modal-tech-box">
+                <strong>Technologies utilisées :</strong>
+                <div class="tech-tags">
+                    <span class="tag">Laravel (Backend REST API)</span>
+                    <span class="tag">React.js (Portails Web)</span>
+                    <span class="tag">Flutter (Applications Mobiles)</span>
+                    <span class="tag">MySQL</span>
+                    <span class="tag">Laravel Sanctum</span>
+                </div>
+            </div>
+        </div>
+    </script>
+
+    <script type="text/template" id="tmpl-examens">
+        <div class="modal-header">
+            <span class="modal-project-badge">Éducation</span>
+            <h2>Gestion des Examens</h2>
+            <h3>Full Stack Software Engineer</h3>
+        </div>
+        <div class="modal-grid">
+            <div class="modal-img-box gradient-examens">
+                <i data-lucide="file-text"></i>
+                <span>Examens Manager</span>
+            </div>
+            <div class="modal-info-box">
+                <h4>Contexte</h4>
+                <p>Application développée pour automatiser l'organisation d'examens scolaires d'envergure, depuis la création des sessions d'examens jusqu'à la délibération finale et la publication des résultats.</p>
+                
+                <h4>Ma mission</h4>
+                <ul>
+                    <li>Analyse des règles fonctionnelles complexes d'attribution de places.</li>
+                    <li>Modélisation de la base de données relationnelle.</li>
+                    <li>Automatisation des processus de calcul des moyennes et attributions de numéros.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="modal-details-full">
+            <h4>Principales fonctionnalités</h4>
+            <div class="feature-tags-grid">
+                <span>Importation massive de listes de candidats via fichiers Excel</span>
+                <span>Génération automatisée et impression de convocations individuelles</span>
+                <span>Attribution automatique aléatoire des numéros de tables et de salles</span>
+                <span>Saisie rapide groupée des notes par centre de composition</span>
+                <span>Calcul automatique des résultats par coefficient et délibération</span>
+            </div>
+            
+            <h4>Défis techniques relevés</h4>
+            <p><strong>Optimisation de l'import Excel :</strong> Gestion de l'importation de listes de milliers de candidats avec validation stricte à la volée pour éviter les doublons ou anomalies d'immatriculation.</p>
+            <p><strong>Calculs automatisés &amp; Performance :</strong> Traitement rapide des moyennes géométriques et coefficients d'examens complexes sans ralentissement du serveur de base de données.</p>
+            
+            <div class="modal-tech-box">
+                <strong>Technologies utilisées :</strong>
+                <div class="tech-tags">
+                    <span class="tag">Laravel</span>
+                    <span class="tag">React</span>
+                    <span class="tag">MySQL</span>
+                    <span class="tag">Laravel Excel</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+            </div>
+        </div>
+    </script>
+
+    <script type="text/template" id="tmpl-za">
+        <div class="modal-header">
+            <span class="modal-project-badge">E-Commerce &amp; Cartographie</span>
+            <h2>Projet Zâ (Restauration avec Géolocalisation)</h2>
+            <h3>Full Stack Software Engineer</h3>
+        </div>
+        <div class="modal-grid">
+            <div class="modal-img-box gradient-za">
+                <i data-lucide="map"></i>
+                <span>Projet Zâ</span>
+            </div>
+            <div class="modal-info-box">
+                <h4>Contexte</h4>
+                <p>Le Projet Zâ est une plateforme de commande de repas en ligne conçue pour optimiser la liaison logistique entre les restaurants, les clients et les coursiers en intégrant un système de géolocalisation dynamique.</p>
+                
+                <h4>Ma mission</h4>
+                <ul>
+                    <li>Conception globale de l'interface utilisateur et du backend PHP.</li>
+                    <li>Intégration de la cartographie Leaflet.js pour le repérage spatial des utilisateurs.</li>
+                    <li>Développement de la logique de calcul d'itinéraire optimal pour les livreurs.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="modal-details-full">
+            <h4>Principales fonctionnalités</h4>
+            <div class="feature-tags-grid">
+                <span>Côté Client : Consultation de menus interactifs, commande, et géolocalisation</span>
+                <span>Côté Resto : Interface de gestion des plats et traitement des commandes</span>
+                <span>Côté Livreur : GPS en direct, sélection des livraisons et suivi des trajets</span>
+                <span>Synchronisation instantanée du statut des commandes</span>
+            </div>
+            
+            <h4>Défis techniques relevés</h4>
+            <p><strong>Intégration Leaflet.js &amp; GPS :</strong> Calcul des distances géodésiques et traitement en temps réel des coordonnées GPS pour estimer l'heure de livraison sans surcharger l'application.</p>
+            
+            <div class="modal-tech-box">
+                <strong>Technologies utilisées :</strong>
+                <div class="tech-tags">
+                    <span class="tag">Laravel</span>
+                    <span class="tag">PHP</span>
+                    <span class="tag">Leaflet.js</span>
+                    <span class="tag">MySQL (Bases de données)</span>
+                    <span class="tag">JavaScript (Logique temps réel)</span>
+                </div>
+            </div>
+        </div>
+    </script>
+
+    <!-- Lucide Icons local bundle (chargé après le DOM, avant app.js) -->
+    <script src="lucide.min.js"></script>
+    <!-- Core Logic script link -->
+    <script src="app.js"></script>
+</body>
+</html>
